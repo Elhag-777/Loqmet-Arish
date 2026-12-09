@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اطلب وكلمنا | لقمة عريش</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/bite-mark.png">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+<header>
+<div class="topline">صنع في مصر — من العريش لكل مصر <span>EST. 2026 &nbsp; ★ &nbsp; EGYPTIAN FOOD</span></div>
+<nav class="navbar" aria-label="القائمة الرئيسية">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/logo.png" alt="لقمة عريش — LOQMET ARISH"></a>
+    <ul class="navlinks">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="menu.html">المنيو</a></li>
+      <li><a href="offers.html">العروض</a></li>
+      <li><a href="about.html">حكايتنا</a></li>
+      <li><a href="about.html#gallery">ألبومنا</a></li>
+      <li><a href="order.html#order">اطلب لقمتك</a></li>
+      <li><a href="order.html#contact">كلمنا</a></li>
+    </ul>
+  </div>
+</nav>
+</header>
+<main>
+<section class="wrap page-heading"><h1>اطلب لقمتك.</h1><p><a href="#account">تسجيل حساب تجريبي</a></p></section><section class="section order" id="order"><div class="wrap">
+  <p class="kicker">06 / ORDER YOUR BITE</p><h2>اطلب لقمتك.</h2>
+  <div class="order-note"><h3>يا أهلاً بالمزاج!</h3><p>اختار الوجبة اللي على مزاجك وسيب باقي التفاصيل علينا.</p><p class="handwritten">تذكرة رقم 01</p><p>١. اختار اللقمة<br>٢. اكتب بياناتك<br>٣. اختار طريقة الاستلام</p><p class="fine">ده نموذج تجريبي للتقييم، مش طلب حقيقي.</p></div>
+  <form id="order-form" class="order-form" action="#order" method="get" novalidate>
+    <fieldset><legend>بيانات طلبك</legend>
+    <p><label for="name">الاسم</label><br><input type="text" name="name" id="name" required></p>
+    <p><label for="phone">التليفون</label><br><input type="text" name="phone" id="phone" required></p>
+    <p><label for="order-email">البريد الإلكتروني</label><br><input type="email" name="email" id="order-email" required></p>
+    <p><label for="meal">اختار لقمتك</label><br><select id="meal" name="meal" required><option value="">اختار من المنيو</option><option value="كشري مصري" data-price="50">كشري مصري — 50 ج.م</option><option value="فول بالخلطة" data-price="25">فول بالخلطة — 25 ج.م</option><option value="طعمية بلدي" data-price="15">طعمية بلدي — 15 ج.م</option><option value="فطير مشلتت" data-price="80">فطير مشلتت — 80 ج.م</option><option value="حواوشي بلدي" data-price="85">حواوشي بلدي — 85 ج.م</option><option value="كبدة إسكندراني" data-price="55">كبدة إسكندراني — 55 ج.م</option><option value="ساندوتش سجق بلدي" data-price="65">ساندوتش سجق بلدي — 65 ج.م</option><option value="ساندوتش كفتة" data-price="75">ساندوتش كفتة — 75 ج.م</option><option value="كباب بلدي" data-price="210">كباب بلدي — 210 ج.م</option><option value="كفتة مشوية" data-price="145">كفتة مشوية — 145 ج.م</option><option value="نصف فرخة مشوية" data-price="150">نصف فرخة مشوية — 150 ج.م</option><option value="مشويات مشكلة" data-price="245">مشويات مشكلة — 245 ج.م</option><option value="محشي مشكل" data-price="90">محشي مشكل — 90 ج.م</option><option value="ملوخية بالفراخ" data-price="135">ملوخية بالفراخ — 135 ج.م</option><option value="فتة باللحمة" data-price="160">فتة باللحمة — 160 ج.م</option><option value="مكرونة بالبشاميل" data-price="95">مكرونة بالبشاميل — 95 ج.م</option><option value="طاجن عكاوي" data-price="210">طاجن عكاوي — 210 ج.م</option><option value="طاجن بامية باللحمة" data-price="155">طاجن بامية باللحمة — 155 ج.م</option><option value="طاجن لسان عصفور" data-price="130">طاجن لسان عصفور — 130 ج.م</option><option value="طاجن بطاطس بالفراخ" data-price="130">طاجن بطاطس بالفراخ — 130 ج.م</option><option value="فتة عرايشية باللحم" data-price="185">فتة عرايشية باللحم — 185 ج.م</option><option value="مندي فراخ" data-price="160">مندي فراخ — 160 ج.م</option><option value="مندي لحم" data-price="210">مندي لحم — 210 ج.م</option><option value="اللصيمة" data-price="80">اللصيمة — 80 ج.م</option><option value="عرض مشويات مشكلة" data-price="219">عرض مشويات مشكلة — 219 ج.م</option><option value="عرض حواوشي بلدي" data-price="75">عرض حواوشي بلدي — 75 ج.م</option><option value="عرض كشري مصري" data-price="45">عرض كشري مصري — 45 ج.م</option><option value="عرض مندي لحم" data-price="189">عرض مندي لحم — 189 ج.م</option></select></p>
+    <p><label for="quantity">الكمية</label><br><select id="quantity" name="quantity"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></p>
+    <p>طريقة الاستلام<br><input type="radio" id="pickup" name="delivery" value="pickup" checked><label for="pickup">استلام من المطعم</label> &nbsp; <input type="radio" id="delivery" name="delivery" value="delivery"><label for="delivery">توصيل</label></p>
+    <p><label for="address">العنوان (للتوصيل)</label><br><input type="text" id="address" name="address"></p>
+    <p><input type="checkbox" id="extra-pickles" name="extra" value="pickles"><label for="extra-pickles">مخلل إضافي (اختياري)</label></p>
+    <p><label for="notes">ملاحظات</label><br><textarea name="notes" id="notes" rows="3" cols="30"></textarea></p>
+    <p class="form-total" id="order-total">الإجمالي: 0 ج.م</p>
+    <input class="button" type="submit" value="إرسال طلب تجريبي">
+    <p id="order-result" class="form-result" aria-live="polite"></p>
+    </fieldset>
+  </form><div class="clear"></div>
+</div></section><section class="section wrap" id="contact"><p class="kicker">07 / SAY HELLO</p><h2>كلمنا ونوّرنا.</h2>
+ <div class="contact-box"><h3>العريش، شمال سيناء</h3><p>مكان افتراضي للمشروع التعليمي.</p><p><a href="mailto:hello@example.com">hello@example.com</a></p><p><a href="https://www.google.com/maps/search/El+Arish+Egypt" target="_blank">العريش على الخريطة ↗</a></p>
+ <table><tr><th colspan="2">مواعيد العمل المقترحة</th></tr><tr><td rowspan="2">كل يوم</td><td>الفطار: 8 ص — 12 ظ</td></tr><tr class="even"><td>الغدا والعشا: 12 ظ — 12 م</td></tr></table></div>
+ <div class="contact-box"><h3>ابعتلنا رسالة</h3><form id="contact-form" action="#contact" method="get" novalidate><p><label for="contact-name">اسمك</label><br><input id="contact-name" type="text" name="name" required></p><p><label for="email">البريد الإلكتروني</label><br><input id="email" type="email" name="email" required></p><p><label for="message">رسالتك</label><br><textarea id="message" name="message" rows="3" cols="30" required></textarea></p><input class="button" type="submit" value="إرسال تجريبي"><p id="contact-result" class="form-result" aria-live="polite"></p></form></div><div class="clear"></div>
+</section><section class="section wrap" id="account">
+  <p class="kicker">08 / DEMO ACCOUNT</p><h2>حساب تجريبي.</h2>
+  <p>النموذج للتدريب على تسجيل البيانات والتحقق منها فقط؛ استخدم بيانات غير حقيقية، ولا تكتب كلمة مرور تستخدمها في أي موقع.</p>
+  <form id="account-form" class="account-form" action="#account" method="post" novalidate>
+    <fieldset><legend>بيانات الحساب التجريبي</legend>
+      <p><label for="account-name">الاسم</label><br><input type="text" id="account-name" required></p>
+      <p><label for="account-email">البريد الإلكتروني</label><br><input type="email" id="account-email" required></p>
+      <p><label for="account-password">كلمة مرور تجريبية (6 حروف على الأقل)</label><br><input type="password" id="account-password" minlength="6" autocomplete="new-password" required></p>
+      <p>طريقة الاستلام المفضلة<br><input type="radio" name="account-delivery" id="account-pickup" value="pickup" checked><label for="account-pickup">استلام</label> &nbsp; <input type="radio" name="account-delivery" id="account-delivery" value="delivery"><label for="account-delivery">توصيل</label></p>
+      <p><label for="account-favorite">قسم الأكل المفضل</label><br><select id="account-favorite" required><option value="">اختار القسم</option><option>الأكل الشعبي</option><option>السندوتشات</option><option>المشويات</option><option>الأكلات البيتية</option><option>الطواجن</option><option>الأكلات السيناوية</option></select></p>
+      <p><label for="account-notes">ملاحظات اختيارية</label><br><textarea id="account-notes" rows="3"></textarea></p>
+      <p><input type="checkbox" id="account-agree" required><label for="account-agree">فاهم إن الحساب تجربة تعليمية فقط</label></p>
+      <input class="button" type="submit" value="تسجيل تجريبي">
+      <p id="account-result" class="form-result" aria-live="polite"></p>
+    </fieldset>
+  </form>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap"><img class="footer-logo" src="images/logo.png" alt="لقمة عريش">
+  <p>أكل بلدي بطعم أصيل.</p>
+  <a href="menu.html">المنيو</a> &nbsp; | &nbsp; <a href="order.html#contact">كلمنا</a> &nbsp; | &nbsp; <a href="#top">ارجع لفوق ↑</a>
+  <p class="fine">مشروع Web Technology تعليمي — براند افتراضي، الأسعار والصور توضيحية. © 2026</p></div>
+</footer>
+</body>
+</html>

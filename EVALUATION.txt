@@ -1,0 +1,52 @@
+Web Technology Project Evaluation — Loqmet Arish
+مطابقة المشروع للبنود التسعة الواردة في ملف Web Project Evaluation.pdf
+
+1. Website Structure
+   index.html, menu.html, offers.html, about.html, order.html.
+   خمس ملفات HTML فعلية، كل ملف يتضمن DOCTYPE وhtml وhead وtitle وmeta charset وviewport.
+   تنظيم CSS وJavaScript والصور والخطوط والفيديو في مجلدات.
+
+2. Navigation
+   جميع الصفحات تحتوي نفس nav وروابط إلى الصفحات الخمس.
+   الروابط الداخلية تشمل الأقسام وتفاصيل الأكلات، ويوجد رابط خارجي إلى خرائط Google.
+   تم التحقق برمجيًا من وجود كل ملف محلي مستهدف وكل ID في الروابط الداخلية.
+
+3. Text & Semantic HTML
+   كل صفحة تحتوي header وnav وmain وsection وfooter.
+   about.html: مستويات h1 إلى h6، paragraphs، strong وem وmark.
+
+4. Images, Multimedia & Lists
+   menu.html: صور الأكلات مع alt وUL.
+   about.html: video مع controls وsource للفيديو المحلي media/menu-tour.mp4 (8 ثوان).
+   about.html: OL وUL متداخلة، وCSS list-style-type: square.
+
+5. Tables
+   offers.html: جدول عروض يحتوي TH وcolspan، وorder.html: جدول المواعيد مع rowspan.
+   style.css: borders وborder-collapse وtr:hover td و.even لألوان الصفوف المتبادلة.
+
+6. HTML Form
+   order.html: نموذج الحساب التجريبي والنماذج الأخرى تتضمن text, email, password,
+   radio, checkbox, select, textarea, submit, labels, required.
+   الحساب والطلب والتواصل مجرد محاكاة محلية؛ لا يتم إرسال بيانات خارج المتصفح.
+
+7. CSS Selectors & Link States
+   style.css: element selector (body)، class (food-card)، ID selector (#menu, #order-total)
+   وحالات :link و:visited و:hover و:active.
+
+8. CSS Styling & Layout
+   css/style.css ملف CSS خارجي موحد؛ ألوان وهوية وخطوط محلية،
+   box model (margin, padding, border)، Flexbox في Navbar وfood-row.
+
+9. JavaScript Interactivity
+   js/script.js: addEventListener للأحداث change وsubmit،
+   checkValidity / reportValidity وشرط رقم الهاتف والعنوان وكلمة المرور التجريبية،
+   تحديث السعر ورسائل النماذج باستخدام textContent وclassName (DOM).
+   اختبار منطقي: حساب 50 × 2 = 100، تغيير الكمية إلى 3 = 150،
+   رفض رقم غير صحيح وعنوان ناقص وكلمة مرور قصيرة، وقبول أمثلة صالحة.
+
+مراجعة التنفيذ:
+- تحقق بنيوي من HTML والروابط الداخلية ووجود الأصول: ناجح.
+- تحقق من وجود 5 HTML وCSS واحد وJS واحد و24 قسم تفاصيل: ناجح.
+- فحص syntax لملف JavaScript واختبارات منطق الدوال باستخدام Node.js: ناجح.
+- فحص ملف الفيديو بواسطة FFprobe: H.264، 720 × 720، 8 ثوانٍ.
+- التقييم النهائي ودرجة المشروع يحددهما المدرس. لم يتم التحقق من الشكل عبر متصفح حي في بيئة التنفيذ.

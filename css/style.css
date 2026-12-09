@@ -1,0 +1,207 @@
+/* الخطوط العربية المختارة من ملفات الطالب */
+@font-face {font-family: Alyamama; src: url('../fonts/Alyamama-Black.ttf');}
+@font-face {font-family: Cairo; src: url('../fonts/Cairo-Bold.ttf');}
+@font-face {font-family: IBMArabic; src: url('../fonts/IBMPlexSansArabic-Regular.ttf');}
+@font-face {font-family: IBMArabic; font-weight: bold; src: url('../fonts/IBMPlexSansArabic-Medium.ttf');}
+/* خطوط محلية: تعريفها مرة واحدة للاستخدام بدون إنترنت */
+
+/* الألوان والخطوط العامة */
+body {margin: 0; background-color: #fff0cd; color: #111111; font-family: IBMArabic, Arial, sans-serif; font-size: 15px; line-height: 1.8; direction: rtl;}
+h1, h2, h3, .brand, .button {font-family: Alyamama, Arial, sans-serif; margin: 0;}
+h1 {font-size: 65px; line-height: 1.35;}
+h2 {font-size: 39px; line-height: 1.5;}
+h3 {font-size: 21px;}
+p {margin: 10px 0 18px;}
+a:link {color: #a42125; text-decoration: none;}
+a:visited {color: #a42125;}
+a:hover {color: #111111; text-decoration: underline;}
+a:active {color: #a42125;}
+img {width: 100%; display: block;}
+.wrap {width: 88%; margin: auto;}
+.clear {clear: both;}
+.section {padding: 54px 0;}
+.kicker {font-family: Arial, sans-serif; direction: ltr; text-align: right; font-weight: bold; letter-spacing: 3px; font-size: 12px; margin: 0 0 5px;}
+.lead {font-size: 18px; margin-bottom: 25px;}
+.fine {font-size: 12px;}
+.topline {background-color: #111111; color: #fff0cd; padding: 7px 6%; font-size: 12px; font-weight: bold;}
+.topline span {float: left; font-family: Arial, sans-serif; letter-spacing: 2px;}
+.navbar {background-color: #fff0cd; border-bottom: 3px solid #111111; padding: 12px 0;}
+.brand {float: right; font-size: 26px; line-height: 1.2; padding: 7px 0;}
+.brand:link, .brand:visited {color: #111111;}
+.brand span, .latin {display: block; font-family: Arial, sans-serif; font-weight: bold; font-size: 12px; letter-spacing: 3px; direction: ltr;}
+.navlinks {list-style-type: none; padding: 0; margin: 13px 0 0; float: left;}
+.navlinks li {display: inline;}
+.navlinks a:link, .navlinks a:visited {padding: 7px 12px; color: #111111; font-weight: bold;}
+.navlinks a:hover {background-color: #a42125; color: #fff0cd; text-decoration: none;}
+.navlinks a:active {background-color: #111111; color: #fff0cd;}
+.hero {background-color: #a42125; color: #fff0cd; border-bottom: 3px solid #111111;}
+.hero-wrap {padding: 42px 0;}
+.hero-copy {float: right; width: 39%; padding-top: 20px;}
+.hero-copy h1 span {color: #fff0cd; background-color: #111111; padding: 0 10px;}
+.hero-copy p {font-size: 19px; line-height: 1.9;}
+.eyebrow {border: 2px solid #fff0cd; width: 88%; text-align: center; padding: 7px; margin-bottom: 24px; font-weight: bold; font-size: 13px;}
+.button, a.button:link, a.button:visited {display: inline-block; background-color: #111111; color: #fff0cd; border: 2px solid #111111; padding: 10px 22px; font-size: 14px; text-decoration: none;}
+a.button:hover, .button:hover {background-color: #fff0cd; color: #111111;}
+a.outline:link, a.outline:visited {border-color: #fff0cd; background-color: #a42125;}
+a.outline:hover {background-color: #fff0cd; color: #111111;}
+a.outline-dark:link, a.outline-dark:visited {background-color: #fff0cd; color: #111111;}
+.hero-image {float: left; width: 56%; border: 3px solid #111111; background-color: #111111;}
+.hero-image img {width: 100%;}
+.hero-image-label {padding: 9px 15px; color: #fff0cd; font-family: Alyamama;}
+.hero-image-label span {float: left; font-family: Arial; letter-spacing: 2px;}
+.hero-ticket {width: 66%; border: 2px dashed #fff0cd; margin-top: 24px; padding: 7px 15px; font-family: Alyamama;}
+.hero-ticket span {font-family: Arial; font-size: 11px; letter-spacing: 2px;}
+.manifesto {background-color: #111111; color: #fff0cd; text-align: center; padding: 12px; font-family: Alyamama; font-size: 14px;}
+.special-card {float: right; width: 23%; margin: 0 0 10px 1.5%; border: 2px solid #111111; background-color: #fff0cd;}
+.special-inner {padding: 13px;}
+.special-card h3 {font-size: 18px; margin: 8px 0;}
+.special-card p {min-height: 58px; font-size: 14px;}
+.price {background-color: #a42125; color: #fff0cd; padding: 3px 10px; font-weight: bold; font-size: 13px;}
+.small-link {font-weight: bold; border-top: 1px solid #111111; display: block; padding-top: 5px;}
+.menu-area {background-color: #a42125; color: #fff0cd; border-top: 3px solid #111111; border-bottom: 3px solid #111111;}
+.menu-tabs {margin: 0 0 25px; padding: 0; list-style-type: none;}
+.menu-tabs li {display: inline;}
+.menu-tabs a:link, .menu-tabs a:visited {display: inline-block; padding: 5px 12px; margin: 4px 0 4px 4px; background-color: #fff0cd; color: #111111; border: 2px solid #111111; font-weight: bold;}
+.menu-tabs a:hover {background-color: #111111; color: #fff0cd; text-decoration: none;}
+table {width: 100%; border-collapse: collapse; border: 1px solid #111111; text-align: right; background-color: #fff0cd; color: #111111;}
+th, td {border-bottom: 1px solid #111111; padding: 8px 10px;}
+th {background-color: #111111; color: #fff0cd; font-weight: bold; font-size: 13px;}
+tr:hover td {background-color: #f1ddad;}
+.offers {background-color: #fff0cd;}
+.offer-photo {width: 54%; float: right; border: 3px solid #111111; margin-top: 20px;}
+.offer-copy {width: 39%; float: left; margin-top: 20px; padding: 12px; border: 2px dashed #a42125;}
+.offer-copy h3 {font-size: 35px;}
+.stamp {background-color: #a42125; color: #fff0cd; width: 135px; text-align: center; border-radius: 30px; font-weight: bold;}
+.big-price {color: #a42125; font-family: Alyamama; font-size: 27px; font-weight: bold;}
+.offers-table {margin-top: 24px;}
+.story {background-color: #111111; color: #fff0cd;}
+.story-copy {width: 48%; float: right;}
+.story-photo {width: 45%; float: left; border: 3px solid #fff0cd; margin-top: 22px;}
+.story-copy p {font-size: 16px;}
+.handwritten {font-family: Alyamama, serif; font-size: 32px; line-height: 1.4;}
+.story-copy .handwritten {font-size: 33px; color: #fff0cd;}
+.story ul {list-style-type: square;}
+.gallery-card {width: 31%; margin-top: 20px; margin-left: 1.5%; float: right; border: 2px solid #111111; background-color: #111111; color: #fff0cd;}
+.gallery-card h3 {font-size: 17px; padding: 8px 12px;}
+.order {background-color: #a42125; color: #fff0cd; border-top: 3px solid #111111; border-bottom: 3px solid #111111;}
+.order-note {width: 35%; float: right; border: 2px dashed #fff0cd; padding: 20px; margin-top: 20px;}
+.order-note h3 {font-size: 29px;}
+.order-form {float: left; width: 55%; margin-top: 20px; background-color: #fff0cd; color: #111111; padding: 16px; border: 2px solid #111111;}
+fieldset {border: 2px solid #111111; padding: 15px;}
+legend {font-family: Alyamama; font-size: 19px; padding: 0 8px;}
+input, select, textarea {font-family: IBMArabic, Arial; font-size: 14px; color: #111111;}
+input[type=text], input[type=email], select, textarea {width: 94%; padding: 8px; border: 1px solid #111111; background-color: #fff9e7;}
+.contact-box {float: right; width: 43%; border: 2px solid #111111; margin-top: 20px; margin-left: 2%; padding: 18px;}
+.footer {background-color: #111111; color: #fff0cd; padding: 35px 0; text-align: center;}
+.footer a:link, .footer a:visited {color: #fff0cd;}
+.footer a:hover {color: #e5ad74;}
+.detail {min-height: 450px;}
+.detail-photo {float: right; width: 48%; border: 3px solid #111111; margin-top: 20px;}
+.detail-copy {float: left; width: 45%; margin-top: 20px;}
+.detail-copy h1 {font-size: 42px;}
+.detail-copy h2 {font-size: 23px;}
+/* صفوف الجدول بألوان متبادلة باستخدام class */
+.even {background-color: #f6e4b9;}
+
+
+/* هوية المطعم واللوجو */
+.brand {width: 220px; padding: 0; margin-left: 15px;}
+.brand img {width: 100%;}
+.navbar {padding: 12px 0;}
+.navlinks {margin-top: 32px;}
+.navlinks a:link, .navlinks a:visited {padding: 7px 9px; font-family: Cairo; font-size: 14px;}
+.hero-copy h1 {font-size: 70px; line-height: 1.25;}
+.hero-copy p {font-size: 19px;}
+.footer-logo {width: 240px; margin: 0 auto 12px; background-color: #fff0cd; padding: 6px; border-radius: 5px;}
+.special-card {width: 23%; margin-left: 1.35%;}
+.special-card h3 {font-family: Cairo; font-size: 18px; min-height: 60px;}
+.special-card p {min-height: 62px;}
+.special-card .small-link {font-family: Cairo;}
+
+/* المنيو: فهرس واضح للأقسام */
+.menu-area {background-color: #fff0cd; color: #111111; border-top: 4px solid #111111;}
+.menu-index {background-color: #111111; color: #fff0cd; padding: 18px 20px; margin-bottom: 24px;}
+.menu-index h3 {margin-bottom: 12px;}
+.menu-tabs {margin: 0; padding: 0;}
+.menu-tabs li {display: inline;}
+.menu-tabs a:link, .menu-tabs a:visited {background-color: #fff0cd; color: #111111; border: 1px solid #fff0cd; font-family: Cairo; font-size: 14px; padding: 7px 12px; border-radius: 3px;}
+.menu-tabs a:hover {background-color: #a42125; color: #fff0cd;}
+.menu-tabs span {font-family: Arial; color: #a42125; font-size: 12px;}
+.menu-tabs a:hover span {color: #fff0cd;}
+.even {background-color: #fff0cd;}
+.order-form select {font-family: IBMArabic;}
+
+/* كل قسم عبارة عن صف من أربعة كروت، باستخدام float فقط */
+.food-category {margin: 0 0 32px; padding: 0;}
+.category-title {border-bottom: 3px solid #111111; margin: 0 0 14px; padding: 6px 0 9px;}
+.category-title h3 {float: right; font-size: 27px; color: #111111; margin: 2px 10px 0;}
+.category-number {float: right; background-color: #a42125; color: #fff0cd; font-family: Arial; font-size: 19px; padding: 5px 10px; font-weight: bold;}
+.category-en {float: left; font-family: Arial; color: #a42125; font-size: 11px; letter-spacing: 1px; margin-top: 15px; font-weight: bold;}
+.food-row {margin: 0 0 8px;}
+a.food-card:link, a.food-card:visited {display: block; float: right; width: 23%; margin: 0 0 12px 1.4%; border: 2px solid #111111; background-color: #fff9e7; color: #111111; text-decoration: none;}
+a.food-card:hover {border-color: #a42125; background-color: #f5dfb4; color: #111111;}
+.food-card img {width: 100%; border-bottom: 2px solid #111111;}
+.food-card-body {padding: 12px;}
+.food-card h3 {font-family: Cairo; font-size: 19px; min-height: 54px; line-height: 1.4;}
+.food-card p {font-size: 13px; line-height: 1.6; min-height: 44px; margin: 6px 0 10px;}
+.food-card-bottom {border-top: 1px solid #111111; padding-top: 9px;}
+.food-card-bottom b {float: right; color: #a42125; font-family: Cairo; font-size: 20px;}
+.food-card-bottom small {font-size: 11px;}
+.food-card-bottom span {float: left; background-color: #111111; color: #fff0cd; padding: 3px 8px; font-size: 12px; margin-top: 4px;}
+a.food-card:hover .food-card-bottom span {background-color: #a42125;}
+.detail-lead {font-size: 18px;}
+.detail-photo {max-width: 490px;}
+.detail-copy h1 {font-size: 48px; line-height: 1.4;}
+.detail-copy .big-price {margin: 10px 0;}
+.related {margin: 45px 0 0; border-top: 3px solid #111111; padding-top: 22px;}
+.related h2 {font-size: 28px; margin-bottom: 16px;}
+
+
+/* تفاصيل الوجبات داخل index.html:
+   :target يظهر القسم الذي يحمل الـ ID الموجود في الرابط.
+   عند الرجوع للمنيو، تختفي التفاصيل وتظهر الصفحة الرئيسية. */
+.dish-details {display: none;}
+.dish-details:target {display: block;}
+.dish-details:target ~ .landing-content {display: none;}
+
+
+/* Flexbox: ترتيب اللوجو والروابط، وترتيب كروت المنيو */
+.navbar .wrap {display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;}
+.navbar .brand, .navbar .navlinks {float: none; margin: 0;}
+.food-row {display: flex; flex-wrap: wrap; gap: 16px;}
+a.food-card:link, a.food-card:visited {float: none; width: 23%; flex: 1 1 20%; max-width: calc((100% - 48px) / 4); margin: 0; box-sizing: border-box;}
+.food-row > .clear {display: none;}
+#menu {padding-top: 38px;}
+#order-total {font-family: Cairo; font-size: 19px; color: #a42125;}
+#video .menu-video {width: 100%; max-width: 620px; border: 3px solid #111111; display: block; background-color: #111111;}
+.page-heading {padding: 30px 0 8px;}
+.page-heading h1 {font-size: 43px;}
+.story ul {list-style-type: square;}
+.detail-copy ul {list-style-type: square;}
+.account-form {max-width: 720px; background-color: #fff9e7; padding: 15px; border: 2px solid #111111;}
+input[type=password] {width: 94%; padding: 8px; border: 1px solid #111111; background-color: #fff9e7;}
+.form-result {font-weight: bold; margin: 12px 0 0;}
+.form-result.error {color: #a42125;}
+.form-result.success {color: #276443;}
+@media (max-width: 760px) {
+  .navbar .wrap {display: block; text-align: center;}
+  .navbar .brand {display: block; margin: 0 auto 12px;}
+  .navlinks li {display: inline-block; margin: 4px 0;}
+  .food-row {gap: 12px;}
+  a.food-card:link, a.food-card:visited {max-width: calc((100% - 12px) / 2); flex: 1 1 40%;}
+  .hero-copy, .hero-image, .offer-photo, .offer-copy, .story-copy, .story-photo, .order-note, .order-form, .contact-box, .detail-photo, .detail-copy, .gallery-card {float: none; width: auto; margin: 12px 0;}
+  .hero-copy h1 {font-size: 46px;}
+  .category-title h3 {font-size: 19px;}
+  .category-en {float: none; display: block; clear: both;}
+  .topline span {display: none;}
+}
+
+/* تنسيق العرض المميز: صورة أصغر والنص بجانبها */
+.offer-highlight {display: flex; align-items: center; gap: 24px; max-width: 860px; margin: 20px auto 0;}
+.offer-highlight .offer-photo {float: none; width: 33%; max-width: 285px; margin: 0; flex-shrink: 0;}
+.offer-highlight .offer-copy {float: none; width: auto; margin: 0; flex: 1; padding: 16px;}
+@media (max-width: 760px) {
+  .offer-highlight {display: block;}
+  .offer-highlight .offer-photo {width: 100%; max-width: 250px; margin: 0 auto 12px;}
+  .offer-highlight .offer-copy {width: auto;}
+}
